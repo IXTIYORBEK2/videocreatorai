@@ -1,0 +1,68 @@
+{
+    "brand": "IX CAPITAL",
+    "symbol": "XAUUSD",
+    "generated_at": "2026-11-11T11:52:16.515139",
+    "overall": {
+        "overall_trend": "BULLISH BIAS",
+        "description": "O'sish yo'nalishi ustun, lekin timeframe'lar to'liq mos emas.",
+        "bullish_timeframes": 1,
+        "bearish_timeframes": 0,
+        "scenarios": {
+            "bullish": "Narx 4065.66 qarshilik zonasidan yuqorida yopilib, qayta test qilsa, o'sish ssenariysi kuzatilishi mumkin.",
+            "bearish": "Narx 4039.59 qo'llab-quvvatlash zonasidan pastda yopilib, qayta test qilsa, pasayish ssenariysi kuzatilishi mumkin."
+        }
+    },
+    "timeframes": {
+        "M5": {
+            "timeframe": "M5",
+            "time": "2026-11-11 08:45:00",
+            "price": 4058.57,
+            "ema20": 4055.13,
+            "ema50": 4050.82,
+            "ema200": 4050.67,
+            "rsi": 62.04,
+            "rsi_state": "NEUTRAL",
+            "macd": 1.7641,
+            "macd_signal": 2.3141,
+            "momentum": "BEARISH",
+            "atr": 3.2,
+            "support": 4039.59,
+            "resistance": 4065.66,
+            "trend": "BULLISH"
+        },
+        "M15": {
+            "timeframe": "M15",
+            "time": "2026-11-11 08:30:00",
+            "price": 4054.5,
+            "ema20": 4049.48,
+            "ema50": 4047.58,
+            "ema200": 4070.44,
+            "rsi": 59.33,
+            "rsi_state": "NEUTRAL",
+            "macd": 4.615,
+            "macd_signal": 3.9996,
+            "momentum": "BULLISH",
+            "atr": 5.99,
+            "support": 4014.54,
+            "resistance": 4065.66,
+            "trend": "MIXED"
+        },
+        "H1": {
+            "timeframe": "H1",
+            "time": "2026-11-11 07:00:00",
+            "price": 4058.34,
+            "ema20": 4053.11,
+            "ema50": 4070.36,
+            "ema200": 4054.01,
+            "rsi": 49.43,
+            "rsi_state": "NEUTRAL",
+            "macd": -12.3439,
+            "macd_signal": -16.2949,
+            "momentum": "BULLISH",
+            "atr": 14.97,
+            "support": 4013.36,
+            "resistance": 4148.38,
+            "trend": "MIXED"
+        }
+    }
+}
